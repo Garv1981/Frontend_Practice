@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family: Arial, sans-serif;
+        background: #fff;
+        display: flex;
+        justify-content: center;
+        margin-top: 50px;
+      }
+      #content {
+        background: #8fb3c9;
+        width: 250px;
+        height: 50px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: bold;
+      }
+      #padding {
+        background: #c8d6a3;
+        padding: 30px 20px;
+        position: relative;
+        border: 2px dashed #666;
+      }
+      #border {
+        background: #f3d6a2;
+        padding: 20px;
+        position: relative;
+        border: 2px solid #000;
+      }
+      #margin {
+        background: #e8c4a2;
+        padding: 30px;
+        position: relative;
+        border: 2px dashed #333;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="margin">
+      Margin
+      <div id="border">
+        Border
+        <div id="padding">
+          Padding
+          <div id="content">Content</div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

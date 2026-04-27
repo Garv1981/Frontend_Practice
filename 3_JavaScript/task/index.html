@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+  #container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  background-color: antiquewhite;
+  justify-content: center;
+  padding: 10px 5px;
+
+}
+
+#container div {
+  border: 2px solid black;
+  padding: 10px;
+  border-radius: 8px;
+  background-color: white;
+
+  width: 200px;         
+  height: 300px;  
+  text-align: center;
+}
+
+
+h1{
+  background-color: aqua;
+  text-align: center;
+}
+  </style>
+</head>
+<body>
+  <h1>Product List</h1>
+  <div id="container"></div>
+  
+  <script src="./script.js"></script>
+</body>
+</html>

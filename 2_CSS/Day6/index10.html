@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    nav{
+      border: 2px solid grey;
+      display: flex;
+      justify-content: space-between;
+      background-color: black;
+      color: white;
+      padding: 14px;
+    }
+    a{
+      text-decoration: none;
+      padding: 7px;
+      color: white;
+    }
+    #ham{
+      color: white;
+      display: none;
+    }
+
+    @media(max-width:600px){
+      #maincontent{
+        display: none;
+      }
+      #ham{
+        display: block;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div id="logo">Logo</div>
+    <div id="maincontent">
+      <a href="">About</a>
+      <a href="">Contact</a>
+      <a href="">Service</a>
+    </div>
+    <div id="ham">Hamburger</div>
+  </nav>
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task</title>
+  <style>
+    
+
+    label{
+      display: inline-block;
+      width: 150px;
+      text-align: right;
+      margin-right: 10px;
+    }
+
+    table{
+      margin-top: 10px;
+    }
+
+    td{
+      padding: 5px;
+    }
+
+    input{
+      padding: 5px;
+    }
+
+    button{
+      margin-top: 10px;
+      display : block;
+      margin: 20px auto;
+
+    }
+
+    form{
+      border: 2px solid black;
+      padding: 15px;
+      width: 50%;
+    }
+    body{
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      
+    }
+    h3,h4{
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Contact Details</h1>
+ 
+
+  <form action="">
+    <h3>Please enter your personal details:</h3>
+    <table>
+      <tr>
+        <td><label for="fname">First Name:*</label></td>
+        <td><input id="fname" type="text" required></td>
+      </tr>
+
+      <tr>
+        <td><label for="lname">Last Name:*</label></td>
+        <td><input id="lname" type="text" required></td>
+      </tr>
+
+      <tr>
+        <td><label for="address">Street Address:</label></td>
+        <td><input id="address" type="text"></td>
+      </tr>
+
+      <tr>
+        <td><label for="city">Town/city:</label></td>
+        <td><input id="city" type="text"></td>
+      </tr>
+
+      <tr>
+        <td><label for="zip">Postcode/zip:</label></td>
+        <td><input id="zip" type="number"></td>
+      </tr>
+
+      <tr>
+        <td><label for="phone">Telephone:</label></td>
+        <td><input id="phone" type="tel"></td>
+      </tr>
+
+      <tr>
+        <td><label for="mobile">Mobile:</label></td>
+        <td><input id="mobile" type="tel"></td>
+      </tr>
+
+      <tr>
+        <td><label for="email">Email address:*</label></td>
+        <td><input id="email" type="email" required></td>
+      </tr>
+    </table>
+    <h4>Fields marked * are required</h4>
+    <button >submit</button>
+  </form>
+
+</body>
+</html>

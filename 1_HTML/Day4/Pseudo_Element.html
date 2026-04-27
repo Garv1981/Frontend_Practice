@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+      /* div + p{
+        color:red;
+      } */
+       div ~ p{
+        color:red;
+      }
+      h1::selection{
+        background-color: yellow;
+      }
+      li::marker{
+        content : "❤️ "
+      }
+      p::first-line{
+        color: green;
+      }
+      p::first-letter{
+        color: blue;
+      }
+      #a::marker{
+        content: "🤣 ";
+      }
+      h1::after{
+         content: "😊 ";
+      }
+      input::placeholder{
+        background-color: rgb(223, 228, 212);
+      }
+      
+  </style>
+</head>
+<body>
+  <div>
+    <p>ansh is a good boy</p>
+    <h1>Punjab</h1>
+  </div>
+  <ul>
+    <li id="a">dsa</li>
+    <li>java</li>
+  </ul>
+    <p>yash</p>
+    <p>aryan</p>
+    College Name: <input type="text" placeholder="LPU">
+</body>
+</html>

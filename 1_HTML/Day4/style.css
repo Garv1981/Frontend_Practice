@@ -1,0 +1,24 @@
+#red{
+  color: red;
+}
+.green{
+  color:green
+}
+p{
+  color: purple;
+}
+/* h1,p{
+  background-color: yellow;
+} */
+#red,.green,p{
+  background-color: antiquewhite;
+}
+
+*{
+  font-family: sans-serif;
+}
+
+div > h1{
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+

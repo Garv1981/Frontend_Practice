@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Forms</title>
+</head>
+<body>
+  <h1>Fill up the form</h1>
+  <form action="">
+    <label for="name">Name: </label>
+    <input type="text" id="name" name="name" placeholder="Enter username" required><br><br>
+
+    <label for="email">Email: </label>
+    <input type="email" name="email" id="email" placeholder="Enter email" value="aryan@capgemini.com" readonly disabled><br><br>
+
+    <label for="age">Age: </label>
+    <input type="number" name="age" id="age" placeholder="Enter age"><br><br>
+
+    <label>Gender: </label>
+    <input type="radio" value = "male" name="gender">Male
+    <input type="radio" value = "female" name="gender">Female<br><br>
+
+    <label for = "hobby">Hobbies: </label>
+    <input type="checkbox" name="hobby">Playing
+    <input type="checkbox" name="hobby">Reading
+    <input type="checkbox" name="hobby">Dancing<br><br>
+
+
+    <label for="city">City: </label>
+    <select name="city" id="city">
+      <option value="banglore">Banglore</option>
+      <option value="delhi">Delhi</option>
+      <option value="mumbai">Mumbai</option>
+    </select><br><br>
+
+    <label for="site">Location: </label>
+    <input list="site" type="text">
+    <datalist id="site">
+      <option value="banglore">Banglore</option>
+      <option value="delhi">Delhi</option>
+      <option value="mumbai">Mumbai</option>
+    </datalist><br><br>
+
+    <label for="stream">Stream: </label>
+      <select name="stream" id="stream">
+        <optgroup label="Frontend">
+          <option value="HTML">HTML</option>
+          <option value="CSS">CSS</option>
+        </optgroup>
+        <optgroup label="Backend">
+          <option value="Java">Java</option>
+          <option value="NodeJS">NodeJS</option>
+        </optgroup>
+      </select><br><br>
+
+    <label for="pass">Password: </label>
+    <input type="password" id="pass" placeholder="Set the password"><br><br>
+
+    <label for="dob">Date of Birth: </label>
+    <input min ="2000-01-12"  max="2025-01-13"  type="date" id="dob"><br><br>
+
+    <label for="pt">Preferred Time: </label>
+    <input type="time" id="pt"><br><br>
+
+    <label for="file">Upload Resume: </label>
+    <input type="file" id="file"><br><br>
+
+    <label for="exp">Experience: </label>
+    <input type="range" id="exp"><br><br>
+
+    <button>Submit</button>
+
+    
+
+
+  </form>
+</body>
+</html>

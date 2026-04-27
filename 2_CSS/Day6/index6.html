@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task-6</title>
+  <style>
+    *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body{
+      background-color: rgba(48, 48, 49, 0.845);
+    }
+    .container{
+      display: flex;
+      width: 80vw;
+      margin:100px auto;
+      justify-content: center;
+      align-items: center;
+      gap: 70px;
+    }
+    .main{
+      flex-grow: 1;
+      color: white;
+    }
+    .sidebar{
+      flex-grow: 1;
+      color: white;
+    }
+    .box{
+      display: flex;
+      width: 80%;
+      margin:20px auto;
+      padding: 10px 35px;
+      border-radius: 8px;
+      background-color: grey;
+
+    }
+    img{
+      
+      padding-right: 15px;
+    }
+    .head{
+      font-size: 50px;
+    }
+    .more{
+      font-weight: bold;
+    }
+
+    .para{
+      margin-top: 25px;
+      color:aqua;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="main">
+        <p class="head">Welcome to the</p>
+        <p class="head more">Frontend Quiz!</p>
+        <p class="para"><i>Pick a subject to get started.</i></p>
+    </div>
+    
+    <div class="sidebar">
+      <div class="box">
+        <img height="20px" src="./html.png" alt="">
+        <h3>HTML</h3>
+      </div>
+      <div class="box">
+        <img height="20px" src="./css.png" alt="">
+        <h3>CSS</h3>
+      </div>
+      <div class="box">
+        <img height="20px" src="./js.png" alt="">
+        <h3>Javascript</h3>
+      </div>
+      <div class="box">
+        <img height="20px" src="./accessibilty.png" alt="">
+        <h3>Accessibility</h3>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

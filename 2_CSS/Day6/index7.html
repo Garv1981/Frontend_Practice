@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        background-color: rgb(218, 244, 254);
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+      }
+      .container{
+        border-radius: 10px;
+        height: 500px;
+        width: 800px;
+        margin: 100px auto;
+        background-color: white;
+        display: flex;
+        padding: 15px;
+      }
+      .sidebar{
+        background-image: url("./task18.jpeg");
+        background-repeat: no-repeat;
+        background-size: cover;
+        border: 1px solid black;
+        border-radius: 10px;
+        color: white;
+        width: 250px;
+        padding: 30px;
+        display: flex;
+        flex-direction: column;
+      }
+      input{
+        padding: 12px;
+        margin: 10px;
+        border-radius: 8px;
+      }
+      .maincontent{
+        padding: 50px;
+        display: flex;
+        flex-direction: column;
+      }
+      #info{
+        font-size: xx-large;
+      }
+      .btn{
+        width: 100px;
+        background-color: blue;
+        color: white;
+      }
+
+      #explain{
+        color: grey;
+        padding-bottom: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="sidebar">
+        <div class="sidebar1">
+          <div class="number">1</div>
+          <div class="num">
+          <div class="stepno">STEP 1</div>
+          <div class="stepname">YOUR INFO</div>
+          </div>
+        </div>
+        <div class="sidebar1">
+          <div class="number">2</div>
+          <div class="num">
+          <div class="stepno">STEP 2</div>
+          <div class="stepname">SELECT PLAN</div>
+          </div>
+        </div>
+        <div class="sidebar1">
+          <div class="number">3</div>
+          <div class="num">
+          <div class="stepno">STEP 3</div>
+          <div class="stepname">ADD-ONS</div>
+          </div>
+        </div>
+        <div class="sidebar1">
+          <div class="number">4</div>
+          <div class="num">
+          <div class="stepno">STEP 4</div>
+          <div class="stepname">SUMMARY</div>
+          </div>
+        </div>
+      </div>
+      <div class="maincontent">
+        <p id="info">Personal info</p>
+        <p id="explain">Please provide your name, email address, and phone number.</p>
+        <label for="name">Name</label>
+        <input type="text" id="name" placeholder="e.g. Stephen King" />
+        <label for="email">Email Address</label>
+        <input
+          type="email"
+          id="email"
+          placeholder="e.g. stephenking@lorem.com"
+        />
+        <label for="phone">Phone Number</label>
+        <input type="number" id="phone" placeholder="e.g. +1 234 567 890" />
+        <input class ="btn" type="submit" value="Next Step" />
+      </div>
+    </div>
+  </body>
+</html>
